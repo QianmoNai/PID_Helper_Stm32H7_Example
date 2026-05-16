@@ -1,0 +1,31 @@
+build/
+mx.scratch/
+
+# STM32CubeMX / IDE local metadata
+.settings/
+.vscode/
+.clangd
+.mxproject
+
+# CMake / Ninja generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+
+# Build outputs
+*.o
+*.obj
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+
+# OS temporary files
+Thumbs.db
+.DS_Store
